@@ -1,14 +1,23 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" class="scroll-smooth scroll-pt-16 motion-reduce:scroll-auto">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Iqbal Fadil | Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
         theme: {
           extend: {
+            fontFamily: {
+              sans: ["Poppins", "sans-serif"],
+            },
             colors: {
               primary: "#6d5dfc",
               accent: "#a7f3d0",
@@ -18,9 +27,11 @@
       };
     </script>
   </head>
-  <body class="bg-slate-50 text-slate-800 antialiased">
+  <body class="bg-slate-50 font-sans text-slate-800 antialiased">
     <nav class="sticky top-0 z-50 border-b border-slate-100 bg-white shadow-sm">
-      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+      <div
+        class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6"
+      >
         <a
           href="#home"
           class="text-xl font-extrabold tracking-tight text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
@@ -29,10 +40,26 @@
         </a>
 
         <div class="hidden items-center gap-8 md:flex">
-          <a class="text-sm font-medium text-slate-600 transition hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" href="#home">Home</a>
-          <a class="text-sm font-medium text-slate-600 transition hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" href="#tentang">Tentang</a>
-          <a class="text-sm font-medium text-slate-600 transition hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" href="#proyek">Proyek</a>
-          <a class="text-sm font-medium text-slate-600 transition hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" href="#kontak">Kontak</a>
+          <a
+            class="text-sm font-medium text-slate-600 transition hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+            href="#home"
+            >Home</a
+          >
+          <a
+            class="text-sm font-medium text-slate-600 transition hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+            href="#tentang"
+            >Tentang</a
+          >
+          <a
+            class="text-sm font-medium text-slate-600 transition hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+            href="#proyek"
+            >Proyek</a
+          >
+          <a
+            class="text-sm font-medium text-slate-600 transition hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+            href="#kontak"
+            >Kontak</a
+          >
         </div>
 
         <button
@@ -43,32 +70,77 @@
           aria-controls="mobile-menu"
           aria-expanded="false"
         >
-          <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          <svg
+            class="h-6 w-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
           </svg>
         </button>
       </div>
 
-      <div id="mobile-menu" class="hidden border-t border-slate-100 bg-white px-4 pb-4 md:hidden">
-        <a class="block rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" href="#home">Home</a>
-        <a class="block rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" href="#tentang">Tentang</a>
-        <a class="block rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" href="#proyek">Proyek</a>
-        <a class="block rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" href="#kontak">Kontak</a>
+      <div
+        id="mobile-menu"
+        class="hidden border-t border-slate-100 bg-white px-4 pb-4 md:hidden"
+      >
+        <a
+          class="block rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+          href="#home"
+          >Home</a
+        >
+        <a
+          class="block rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+          href="#tentang"
+          >Tentang</a
+        >
+        <a
+          class="block rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+          href="#proyek"
+          >Proyek</a
+        >
+        <a
+          class="block rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+          href="#kontak"
+          >Kontak</a
+        >
       </div>
     </nav>
 
     <main>
-      <section id="home" class="overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white">
-        <div class="mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 sm:px-6 md:grid-cols-2 md:py-28">
+      <section
+        id="home"
+        class="overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white"
+      >
+        <div
+          class="mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 sm:px-6 md:grid-cols-2 md:py-28"
+        >
           <div class="order-2 text-center md:order-1 md:text-left">
-            <p class="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-accent">Halo, saya</p>
-            <h1 class="mb-5 text-4xl font-black leading-tight sm:text-5xl lg:text-6xl">
+            <p
+              class="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-accent"
+            >
+              Halo, saya
+            </p>
+            <h1
+              class="mb-5 text-4xl font-black leading-tight sm:text-5xl lg:text-6xl"
+            >
               Iqbal <span class="text-accent">Fadil</span>
             </h1>
-            <p class="mx-auto mb-8 max-w-xl text-lg text-slate-300 sm:text-xl md:mx-0">
+            <p
+              class="mx-auto mb-8 max-w-xl text-lg text-slate-300 sm:text-xl md:mx-0"
+            >
               Front-End Developer <span class="text-accent">|</span> UI Designer
             </p>
-            <div class="flex flex-col justify-center gap-3 sm:flex-row md:justify-start">
+            <div
+              class="flex flex-col justify-center gap-3 sm:flex-row md:justify-start"
+            >
               <a
                 href="#proyek"
                 class="rounded-lg bg-primary px-6 py-3 font-semibold text-white transition hover:bg-violet-500 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
@@ -87,9 +159,13 @@
             <div
               role="img"
               aria-label="Placeholder foto profil dengan inisial IF"
-              class="flex h-48 w-48 items-center justify-center rounded border-4 border-white/20 bg-gradient-to-br from-primary to-indigo-400 text-6xl font-black text-white shadow-2xl shadow-indigo-950/50 sm:h-60 sm:w-60 sm:text-7xl"
+              class="aspect-square w-full max-w-[20rem] overflow-hidden rounded-2xl bg-gradient-to-br from-primary to-indigo-500 p-1 shadow-2xl shadow-indigo-950/50 sm:max-w-[24rem] lg:max-w-[28rem]"
             >
-              <img src="./img/alamak.jpg" alt="Foto Profil Iqbal Fadil" class="h-full w-full rounded object-cover" />
+              <img
+                src="./img/alamak.jpg"
+                alt="Foto Profil Iqbal Fadil"
+                class="h-full w-full rounded-xl object-cover"
+              />
             </div>
           </div>
         </div>
@@ -98,30 +174,57 @@
       <section id="tentang" class="py-16 sm:py-20">
         <div class="mx-auto max-w-6xl px-4 sm:px-6">
           <div class="mb-10">
-            <p class="mb-2 text-sm font-bold uppercase tracking-widest text-primary">Yuk Mengenal lebih lanjut</p>
-            <h2 class="text-3xl font-extrabold text-slate-900 sm:text-4xl">Tentang Saya</h2>
+            <p
+              class="mb-2 text-sm font-bold uppercase tracking-widest text-primary"
+            >
+              Yuk Mengenal lebih lanjut
+            </p>
+            <h2 class="text-3xl font-extrabold text-slate-900 sm:text-4xl">
+              Tentang Saya
+            </h2>
           </div>
           <div class="grid gap-10 md:grid-cols-2 md:gap-16">
             <div class="space-y-4 leading-relaxed text-slate-600">
               <p>
-                Hallo, Perkenalkan saya Iqbal Fadil, Mahasiswa Semester 3 Program Studi Sistem Informasi di Universitas Ahmad Dahlan.
+                Hallo, Perkenalkan saya Iqbal Fadil, Mahasiswa Semester 3
+                Program Studi Sistem Informasi di Universitas Ahmad Dahlan.
               </p>
               <p>
-                Saya lahir di Kebumen, sebuah kota kecil di pesisir Jawa Tengah. Lanting dan mendoan adalah makanan ciri khas di kotaku
+                Saya lahir di Kebumen, sebuah kota kecil di pesisir Jawa Tengah.
+                Lanting dan mendoan adalah makanan ciri khas di kotaku
               </p>
               <p>
-                Saya tertarik dengan bidang desain grafis, fotografi, videografi dan tampilan website atau aplikasi.
+                Saya tertarik dengan bidang desain grafis, fotografi, videografi
+                dan tampilan website atau aplikasi.
               </p>
             </div>
             <div>
               <h3 class="mb-5 text-lg font-bold text-slate-900">Skills</h3>
               <div class="flex flex-wrap gap-3">
-                <span class="rounded-full bg-violet-100 px-4 py-2 text-sm font-semibold text-violet-800">HTML</span>
-                <span class="rounded-full bg-sky-100 px-4 py-2 text-sm font-semibold text-sky-800">CSS</span>
-                <span class="rounded-full bg-amber-100 px-4 py-2 text-sm font-semibold text-amber-800">JavaScript</span>
-                <span class="rounded-full bg-cyan-100 px-4 py-2 text-sm font-semibold text-cyan-800">Tailwind CSS</span>
-                <span class="rounded-full bg-pink-100 px-4 py-2 text-sm font-semibold text-pink-800">UI Design</span>
-                <span class="rounded-full bg-emerald-100 px-4 py-2 text-sm font-semibold text-emerald-800">Responsive Design</span>
+                <span
+                  class="rounded-full bg-violet-100 px-4 py-2 text-sm font-semibold text-violet-800"
+                  >HTML</span
+                >
+                <span
+                  class="rounded-full bg-sky-100 px-4 py-2 text-sm font-semibold text-sky-800"
+                  >CSS</span
+                >
+                <span
+                  class="rounded-full bg-amber-100 px-4 py-2 text-sm font-semibold text-amber-800"
+                  >JavaScript</span
+                >
+                <span
+                  class="rounded-full bg-cyan-100 px-4 py-2 text-sm font-semibold text-cyan-800"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="rounded-full bg-pink-100 px-4 py-2 text-sm font-semibold text-pink-800"
+                  >UI Design</span
+                >
+                <span
+                  class="rounded-full bg-emerald-100 px-4 py-2 text-sm font-semibold text-emerald-800"
+                  >Responsive Design</span
+                >
               </div>
             </div>
           </div>
@@ -131,39 +234,95 @@
       <section id="proyek" class="bg-white py-16 sm:py-20">
         <div class="mx-auto max-w-6xl px-4 sm:px-6">
           <div class="mb-10 text-center">
-            <p class="mb-2 text-sm font-bold uppercase tracking-widest text-primary">Karya pilihan</p>
-            <h2 class="text-3xl font-extrabold text-slate-900 sm:text-4xl">Proyek Saya</h2>
-            <p class="mx-auto mt-3 max-w-xl text-slate-600">Ini beberapa proyek yang pernah saya kerjakan.</p>
+            <p
+              class="mb-2 text-sm font-bold uppercase tracking-widest text-primary"
+            >
+              Karya pilihan
+            </p>
+            <h2 class="text-3xl font-extrabold text-slate-900 sm:text-4xl">
+              Proyek Saya
+            </h2>
+            <p class="mx-auto mt-3 max-w-xl text-slate-600">
+              Ini beberapa proyek yang pernah saya kerjakan.
+            </p>
           </div>
           <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <article
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
+            >
               <div>
-                <img src="./img/entahlah.jpg" alt="Placeholder gambar aplikasi toko online" class="h-48 w-full object-cover transition group-hover:scale-105" />
+                <img
+                  src="./img/entahlah.jpg"
+                  alt="Placeholder gambar aplikasi toko online"
+                  class="h-48 w-full object-cover transition group-hover:scale-105"
+                />
               </div>
               <div class="p-6">
-                <h3 class="mb-2 text-xl font-bold text-slate-900">Aplikasi Toko Online</h3>
-                <p class="mb-5 leading-relaxed text-slate-600">Konsep toko online dengan katalog produk yang gampang dijelajahi, termasuk lewat layar ponsel.</p>
-                <a href="#kontak" class="rounded-lg bg-primary px-6 py-3 font-semibold text-white transition hover:bg-violet-500 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lihat Detail <span class="ml-1" aria-hidden="true">&rarr;</span></a>
+                <h3 class="mb-2 text-xl font-bold text-slate-900">
+                  Aplikasi Toko Online
+                </h3>
+                <p class="mb-5 leading-relaxed text-slate-600">
+                  Konsep toko online dengan katalog produk yang gampang
+                  dijelajahi, termasuk lewat layar ponsel.
+                </p>
+                <a
+                  href="#kontak"
+                  class="rounded-lg bg-primary px-6 py-3 font-semibold text-white transition hover:bg-violet-500 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  >Lihat Detail
+                  <span class="ml-1" aria-hidden="true">&rarr;</span></a
+                >
               </div>
             </article>
-            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <article
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
+            >
               <div>
-                <img src="./img/skuy.jpg" alt="Placeholder gambar dashboard analitik" class="h-48 w-full object-cover transition group-hover:scale-105" />
+                <img
+                  src="./img/skuy.jpg"
+                  alt="Placeholder gambar dashboard analitik"
+                  class="h-48 w-full object-cover transition group-hover:scale-105"
+                />
               </div>
               <div class="p-6">
-                <h3 class="mb-2 text-xl font-bold text-slate-900">Dashboard Analitik</h3>
-                <p class="mb-5 leading-relaxed text-slate-600">Dashboard sederhana buat melihat angka dan ringkasan data dengan cepat tanpa bikin bingung.</p>
-                <a href="#kontak" class="rounded-lg bg-primary px-6 py-3 font-semibold text-white transition hover:bg-violet-500 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lihat Detail <span class="ml-1" aria-hidden="true">&rarr;</span></a>
+                <h3 class="mb-2 text-xl font-bold text-slate-900">
+                  Dashboard Analitik
+                </h3>
+                <p class="mb-5 leading-relaxed text-slate-600">
+                  Dashboard sederhana buat melihat angka dan ringkasan data
+                  dengan cepat tanpa bikin bingung.
+                </p>
+                <a
+                  href="#kontak"
+                  class="rounded-lg bg-primary px-6 py-3 font-semibold text-white transition hover:bg-violet-500 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  >Lihat Detail
+                  <span class="ml-1" aria-hidden="true">&rarr;</span></a
+                >
               </div>
             </article>
-            <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <article
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
+            >
               <div>
-                <img src="./img/test.jpg" alt="Placeholder gambar website portofolio" class="h-48 w-full object-cover transition group-hover:scale-105" />
+                <img
+                  src="./img/test.jpg"
+                  alt="Placeholder gambar website portofolio"
+                  class="h-48 w-full object-cover transition group-hover:scale-105"
+                />
               </div>
               <div class="p-6">
-                <h3 class="mb-2 text-xl font-bold text-slate-900">Website Portofolio</h3>
-                <p class="mb-5 leading-relaxed text-slate-600">Website pribadi yang nyaman dibuka di mana saja untuk berbagi profil, skill, dan hasil karya.</p>
-                <a href="https://afsansnusa.github.io/portofolioku/" class="rounded-lg bg-primary px-6 py-3 font-semibold text-white transition hover:bg-violet-500 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Lihat Detail <span class="ml-1" aria-hidden="true">&rarr;</span></a>
+                <h3 class="mb-2 text-xl font-bold text-slate-900">
+                  Website Portofolio
+                </h3>
+                <p class="mb-5 leading-relaxed text-slate-600">
+                  Website pribadi yang nyaman dibuka di mana saja untuk berbagi
+                  profil, skill, dan hasil karya.
+                </p>
+                <a
+                  href="https://afsansnusa.github.io/portofolioku/"
+                  class="rounded-lg bg-primary px-6 py-3 font-semibold text-white transition hover:bg-violet-500 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  >Lihat Detail
+                  <span class="ml-1" aria-hidden="true">&rarr;</span></a
+                >
               </div>
             </article>
           </div>
@@ -172,26 +331,59 @@
     </main>
 
     <footer id="kontak" class="bg-slate-950 text-slate-300">
-      <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-3">
+      <div
+        class="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-3"
+      >
         <div>
           <h2 class="mb-4 text-lg font-bold text-white">Info Kontak</h2>
           <p class="mb-2">Gass eksplor!!</p>
-          <a href="mailto:afsansnusantara@gmail.com" class="text-accent transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">afsansnusantara@gmail.com</a>
+          <a
+            href="mailto:afsansnusantara@gmail.com"
+            class="text-accent transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+            >afsansnusantara@gmail.com</a
+          >
         </div>
         <div>
           <h2 class="mb-4 text-lg font-bold text-white">Navigasi</h2>
           <div class="flex flex-col items-start gap-2">
-            <a class="transition hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent" href="#home">Home</a>
-            <a class="transition hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent" href="#tentang">Tentang</a>
-            <a class="transition hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent" href="#proyek">Proyek</a>
+            <a
+              class="transition hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              href="#home"
+              >Home</a
+            >
+            <a
+              class="transition hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              href="#tentang"
+              >Tentang</a
+            >
+            <a
+              class="transition hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              href="#proyek"
+              >Proyek</a
+            >
           </div>
         </div>
         <div>
           <h2 class="mb-4 text-lg font-bold text-white">Media Sosial</h2>
           <div class="flex flex-wrap gap-3">
-            <a href="https://instagram.com/fadilif_" aria-label="Instagram" class="rounded-lg border border-slate-700 px-3 py-2 text-sm transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">Instagram</a>
-            <a href="https://linkedin.com/in/fadilif_" aria-label="LinkedIn" class="rounded-lg border border-slate-700 px-3 py-2 text-sm transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">LinkedIn</a>
-            <a href="https://github.com/afsansnusa/" aria-label="GitHub" class="rounded-lg border border-slate-700 px-3 py-2 text-sm transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">GitHub</a>
+            <a
+              href="https://instagram.com/fadilif_"
+              aria-label="Instagram"
+              class="rounded-lg border border-slate-700 px-3 py-2 text-sm transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              >Instagram</a
+            >
+            <a
+              href="https://linkedin.com/in/fadilif_"
+              aria-label="LinkedIn"
+              class="rounded-lg border border-slate-700 px-3 py-2 text-sm transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              >LinkedIn</a
+            >
+            <a
+              href="https://github.com/afsansnusa/"
+              aria-label="GitHub"
+              class="rounded-lg border border-slate-700 px-3 py-2 text-sm transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              >GitHub</a
+            >
           </div>
         </div>
       </div>
